@@ -1,4 +1,4 @@
-# Contributors - eoin55
+# Contributor: eoin55
 
 ## Role
 
