@@ -1,4 +1,5 @@
-# Contributor: eoin55
+## Contributor
+[eoin55](https://github.com/eoin55)
 
 ## Role
 
